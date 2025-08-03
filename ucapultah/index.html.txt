@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="id"><head>  <meta charset="UTF-8">  <title>Ucapan Spesial untuk Dita</title>  <style>    body {      font-family: 'Segoe UI', sans-serif;      background-color: #fffaf4;      text-align: center;      padding: 20px;      color: #333;    }
+    h1 {      color: #b3478c;      margin-bottom: 30px;    }
+    .image {      width: 90%;      max-width: 500px;      border-radius: 12px;      margin: 20px auto;      box-shadow: 0 4px 12px rgba(0,0,0,0.15);    }
+    .text-box {      background: #fff;      padding: 20px;      border-radius: 14px;      box-shadow: 0 4px 10px rgba(0,0,0,0.1);      margin: 30px auto;      width: 90%;      max-width: 600px;      line-height: 1.8;      font-size: 16px;    }
+    audio {      margin-top: 40px;      width: 90%;      max-width: 400px;    }  </style></head><body>
+  <h1> Selamat Level Up & Wisuda, Dita! </h1>
+  <!-- Gambar 1: Wisuda -->  <img src="https://i.postimg.cc/rdk7pSQ7/image.jpg" class="image" alt="Graduation">
+  <!-- Gambar 2: Ucapan ulang tahun -->  <img src="https://i.postimg.cc/QFfSm98t/image.jpg" class="image" alt="Ucapan Doa Ulang Tahun">
+  <!-- Ucapan 1 -->  <div class="text-box">    <p>Pii besdeyy dit. Di umur yg ke 24, Allah mampukan dita untuk bisa melewati level2 yg ada dalam hidup. Diberikan kesabaran, umur panjang, rezeky yg halal dan luas, tentunya kesehatan fisik dan batin. Semakin taat kepada-Nya, terkabul doa2 dan hajat serta mimpi yg selama ini menjadi wishlist. Aamiin.</p>  </div>
+  <!-- Gambar 3: Teman Lentera -->  <img src="https://i.postimg.cc/CRxsRhGV/image.jpg" class="image" alt="Teman Lentera">
+  <!-- Ucapan 2 -->  <div class="text-box">    <p>Thn 2025 Teman Lentera semakin berkembang dan menjadi wadah anak2 langit untuk mengantarkan mimpi2 mereka untuk menjadi sukses dunia akhirat. Aamiin.</p>    <p>Ya Allah, jadikanlah Teman Lentera yang Dita dirikan dan teman2-nya selalu bersinar untuk Nusantara. Aamiin.</p>    <p>Sukses selalu Ditt. Gw selalu seneng dan support liat sesuatu yg u kerjain berhasil . Sekalipun belum berhasil, berarti Allah lagi menyiapkan yg terbaik yaa. Selalu doakan yg terbaik buat Dita </p>  </div>
+  <!-- Musik -->  <audio controls autoplay loop>    <source src="reartsy.co.za - Iwan Fals - Selamat (Official Music Video).mp3" type="audio/mpeg">    Browser kamu tidak mendukung pemutar musik.  </audio>
+</body></html>
